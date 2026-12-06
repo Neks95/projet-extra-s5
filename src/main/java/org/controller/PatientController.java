@@ -8,6 +8,8 @@ import org.springframework.context.ApplicationContext;
 import org.model.GroupeSanguin;
 import org.model.Patient;
 import org.service.GroupeSanguinService;
+import org.utils.RabbitMqPublisher;
+
 import java.time.LocalDate;
 
 import java.util.List;
@@ -76,6 +78,7 @@ public class PatientController {
         p.setHasQrcode(false);
         p.setGroupeSanguin(groupeService.findById(idGroupeSanguin));
         service.save(p);
+        RabbitMqPublisher.publierIdPatient(p.getIdPatient());
 
         return new ModelAndView("redirect");
     }

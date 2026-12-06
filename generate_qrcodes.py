@@ -3,7 +3,7 @@ import requests
 import qrcode
 
 API_URL = "http://localhost:8080/test_war_exploded/api/patients"
-QR_URL = "http://192.168.4.89:8081/patient/{id}"
+QR_URL = "http://localhost:8081/patient/{id}"
 BASE_DIR = "/var/www/qrcdn"
 
 
