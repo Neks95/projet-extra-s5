@@ -1,0 +1,20 @@
+Projet extra : systeme antecedent medicale (presicription,ordonnance)
+techno : framework S5
+but : patient avec identifiant unique , atao amin'qr code ( url atao php => mampiasa web services)
+bonus : Modele d'IA prediction la maladie selon les symptomes .
+
+Sprint 1 :
+ table de patient , gestion de patient CRUD (etat civil)
+ protegena le app
+
+
+role = publique , medecin , patient .
+
+ Sprint 2 :
+ Principe CDN .
+ fonction hors web (main()): mijery anaty table patient via PatientController.getAll() => raha mbola tsisy qrcode (.jpeg) de creena .
+ patient/[id]/qrcode/[id]-qrcode.jpeg makany amin'le php .
+ le qrcode => http://localhost:77/patient/[id]
+ 2 bis : affichena anaty php (/patient/id)
+
+ Message broker : rabbit HQ .

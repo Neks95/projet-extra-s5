@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <servlet>
+        <servlet-name>FrontControllerServlet</servlet-name>
+        <servlet-class>main.java.controller.FrontControllerServlet</servlet-class>
+
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FrontControllerServlet</servlet-name>
+        <url-pattern>/</url-pattern>
+    </servlet-mapping>
+
+    <context-param>
+        <param-name>controllerPackage</param-name>
+        <param-value>org.controller</param-value>
+    </context-param>
+
+    <context-param>
+        <param-name>springPackages</param-name>
+        <param-value>org.config,org.service,org.repository</param-value>
+    </context-param>
+    <context-param>
+        <param-name>prefix</param-name>
+        <param-value>/WEB-INF/pages/</param-value>
+    </context-param>
+    <context-param>
+        <param-name>suffix</param-name>
+        <param-value>.jsp</param-value>
+    </context-param>
+    <context-param>
+        <param-name>connection-session</param-name>
+        <param-value>connected</param-value>
+    </context-param>
+    <context-param>
+        <param-name>role-session</param-name>
+        <param-value>role</param-value>
+    </context-param>
+
+</web-app>
